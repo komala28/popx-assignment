@@ -23,7 +23,5 @@ npm install
 npm run dev
 
 ## Live Demo
-<your-vercel-link>
+<your-vercel-link-------https://popx-assignment-ruddy-alpha.vercel.app/>
 
-## GitHub Repository
-<your-github-link>
